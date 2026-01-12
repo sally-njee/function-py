@@ -1,0 +1,33 @@
+def add_number(a,b):
+    return a+b
+print(add_number(10,5))
+
+def subtract(a,b):
+    return a-b
+print(subtract(20,8))
+
+def divide(a,b):
+  if b==0:
+    return"division by zero not allowed" 
+    return a/b
+print(divide(15, 3))
+  
+def area_rectangle(length,width):
+      return length*width
+print (area_rectangle(10,5))
+
+def area_circle(radius):
+    pi =3.142
+    return pi*radius *radius 
+print (area_circle(7))
+
+def average (a,b,c):
+    return (a+b+c)/3
+print(average (10,20,30))
+
+def check_even_odd(number):
+    if number % 2==0:
+        return"even"
+    else:
+        return"odd"
+    print(check_even_odd(17))
